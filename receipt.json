@@ -1,0 +1,44 @@
+{
+  "network": "testnet",
+  "payer": "GBEJEN3FGCNLURXCQHAOHDXQYPC3WSCQRYTZAYWRQZXKJYDNBOKPKGOJ",
+  "invoice": {
+    "id": "INV-2026-ORBIT-001",
+    "total_stroops": 1000000001,
+    "shares": [
+      {
+        "address": "GBXDYSS7DYXNIKBCQQD3UDW7IZF2JT5KREHG3DYL55QZPG2DSSDLOH2P",
+        "bps": 5000
+      },
+      {
+        "address": "GCIUBZQAG4XV2DFYOZ3Y7VJSABNCQFOHIKUTFP6VVAXQGYUVRYTCDNL3",
+        "bps": 3000
+      },
+      {
+        "address": "GDJ5B64XTTJ6CJ4JSNHPZVLGRTJIMGVKAGEVFO5NVZAQQAY5J2AHCXJE",
+        "bps": 2000
+      }
+    ],
+    "note": "OrbitSplit demo split payment (Stellar testnet)"
+  },
+  "invoice_sha256": "f6abaf46638e024fe988e967b881c128a6e2353c04f1240767420a8e78eced77",
+  "allocations": [
+    {
+      "address": "GBXDYSS7DYXNIKBCQQD3UDW7IZF2JT5KREHG3DYL55QZPG2DSSDLOH2P",
+      "stroops": 500000001,
+      "xlm": "50.0000001"
+    },
+    {
+      "address": "GCIUBZQAG4XV2DFYOZ3Y7VJSABNCQFOHIKUTFP6VVAXQGYUVRYTCDNL3",
+      "stroops": 300000000,
+      "xlm": "30.0000000"
+    },
+    {
+      "address": "GDJ5B64XTTJ6CJ4JSNHPZVLGRTJIMGVKAGEVFO5NVZAQQAY5J2AHCXJE",
+      "stroops": 200000000,
+      "xlm": "20.0000000"
+    }
+  ],
+  "split_tx_hash": "1585b9767c15a8e37124363f1b9f513be47167b57aa0d1a2403fe7a9d7c51483",
+  "anchor_tx_hash": "a576e9bfd520a7c415e5c520c963c422b01281b7f195d7903f1b517760f6929e",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/1585b9767c15a8e37124363f1b9f513be47167b57aa0d1a2403fe7a9d7c51483"
+}
